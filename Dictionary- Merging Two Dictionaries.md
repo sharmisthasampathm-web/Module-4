@@ -12,7 +12,16 @@ To write a Python program that merges **two dictionaries** and combines their ke
 ## 🧾 Program
 
 Add code here
+dict1 = {"name": "Alex", "age": 15}
+dict2 = {"age": 16, "city": "London"}
 
+def merge(dict1, dict2):
+    return {**dict1, **dict2}
+
+merged_dict = merge(dict1, dict2)
+print(merged_dict)
 ## Output
+<img width="496" height="55" alt="image" src="https://github.com/user-attachments/assets/277b8a1b-3ade-40fc-b489-658389999b4d" />
 
 ## Result
+Hence from the above program we can merges two dictionaries into one dictionary.
